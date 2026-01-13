@@ -87,7 +87,7 @@ Your development environment is all set for you to start. Based on our [JavaScri
 
 <br />
 
-## ✨ Customize your site in 3 steps
+## ✨ Customize your site in 4 steps
 
 This project is built to be easily customizable. Each section of the site is a separate component, and your information needs to be set in only one spot. This is not only for ease of updating, but so you can see how prop values are passed to React components.
 
@@ -178,6 +178,34 @@ const projectList = [
   },
 ];
 ```
+
+### 4️⃣ Customize your Starter Templates
+
+The Starter Templates section showcases reusable code templates for various web development projects. Within `/src/Components/StarterTemplates.jsx` you will find the `templateList` array that you can customize:
+
+Each template object includes:
+* `title`: name of the template
+* `description`: brief description of what the template provides
+* `techStack`: array of technologies used (displayed as tags)
+* `codeUrl`: link to the template's source code repository
+* `demoUrl`: link to a live demo (set to `null` if not available)
+* `category`: category badge (e.g., "Marketing", "Admin", "Content")
+
+```javascript
+const templateList = [
+  {
+    title: "Responsive Landing Page",
+    description: "A modern, mobile-first landing page template...",
+    techStack: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    codeUrl: "https://github.com/your-username/landing-page-template",
+    demoUrl: "https://your-demo-site.com",
+    category: "Marketing",
+  },
+  // Add more templates...
+];
+```
+
+**Note**: The default template links are placeholders. Replace them with links to your actual starter template repositories to showcase your own reusable code.
 
 <br/>
 
