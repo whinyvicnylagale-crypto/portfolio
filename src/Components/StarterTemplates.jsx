@@ -12,6 +12,10 @@ import React from "react";
  *
  * An array of objects representing different starter templates available.
  * Each template includes title, description, tech stack, and links to code/demo.
+ *
+ * Note: The codeUrl values below are placeholder links to educational resources.
+ * When implementing your own portfolio, replace these with links to your actual
+ * starter template repositories.
  */
 const templateList = [
   {
@@ -20,7 +24,7 @@ const templateList = [
       "A modern, mobile-first landing page template with hero section, features grid, testimonials, and contact form. Perfect for product launches or marketing campaigns.",
     techStack: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
     codeUrl: "https://github.com/microsoft/Web-Dev-For-Beginners",
-    demoUrl: "#",
+    demoUrl: null,
     category: "Marketing",
   },
   {
@@ -29,7 +33,7 @@ const templateList = [
       "Full-featured admin dashboard template with authentication, charts, tables, and dark mode. Built with React and modern UI components.",
     techStack: ["React", "React Router", "Chart.js", "CSS Modules"],
     codeUrl: "https://github.com/microsoft/Web-Dev-For-Beginners",
-    demoUrl: "#",
+    demoUrl: null,
     category: "Admin",
   },
   {
@@ -38,7 +42,7 @@ const templateList = [
       "Clean and minimal blog template with markdown support, tags, search functionality, and responsive design. Great for personal or technical blogs.",
     techStack: ["React", "Markdown", "CSS3", "Local Storage"],
     codeUrl: "https://github.com/microsoft/Web-Dev-For-Beginners",
-    demoUrl: "#",
+    demoUrl: null,
     category: "Content",
   },
   {
@@ -47,7 +51,7 @@ const templateList = [
       "Modern e-commerce product page with image gallery, size/color selection, shopping cart integration, and mobile-optimized checkout flow.",
     techStack: ["React", "Redux", "Styled Components", "API Integration"],
     codeUrl: "https://github.com/microsoft/Web-Dev-For-Beginners",
-    demoUrl: "#",
+    demoUrl: null,
     category: "E-commerce",
   },
   {
@@ -56,7 +60,7 @@ const templateList = [
       "Customizable portfolio template with project showcase, about section, skills display, and contact form. Perfect for developers and designers.",
     techStack: ["React", "CSS3", "Parcel", "GitHub Pages"],
     codeUrl: "https://github.com/microsoft/codespaces-project-template-js",
-    demoUrl: "#",
+    demoUrl: null,
     category: "Portfolio",
   },
   {
@@ -65,7 +69,7 @@ const templateList = [
       "Boilerplate for building applications with RESTful API integration, error handling, loading states, and data caching strategies.",
     techStack: ["React", "Axios", "React Query", "TypeScript"],
     codeUrl: "https://github.com/microsoft/Web-Dev-For-Beginners",
-    demoUrl: "#",
+    demoUrl: null,
     category: "Backend",
   },
 ];
@@ -102,7 +106,7 @@ const StarterTemplates = () => {
               >
                 View Code
               </a>
-              {template.demoUrl !== "#" && (
+              {template.demoUrl && (
                 <a
                   href={template.demoUrl}
                   target="_blank"
